@@ -1,11 +1,9 @@
 # NYI Features
-* Weapon picker (functional, incomplete)
-* Gear picker modal (not started)
-* * Recommend gear based on selected abilities
-* * * Opt into other "flexible" gear available through GrizzCo and SplatNet
-* Build sharing (not started)
+* Generate a sharable, embeddable "card" image of your selected build
+* Simple explanation for each stat
+* Expose more weapon info (eg speed tier)
 
 # Planned Improvements
-* Many, many UI refinements
 * MAJOR cleanup CSS - break things down better, remove useless classes
 * Improve angular component implementation
+* Lots of code cleanup, goodness
